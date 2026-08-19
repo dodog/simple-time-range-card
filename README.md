@@ -32,14 +32,11 @@ input_datetime:
 
 ### HACS (recommended)
 
-1. Go to HACS → Frontend → the three-dot menu → **Custom repositories**
-2. Add this repository's URL, category **Dashboard**
-3. Search for "Simple Time Range Card" and install
-4. Add the resource (HACS usually does this automatically):
-   ```yaml
-   url: /hacsfiles/simple-time-range-card/simple-time-range-card.js
-   type: dashboard
-   ```
+1. [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dodog&repository=simple-time-range-card&category=dashboard)
+
+2. Add this repository
+3. Click **download** on bottom right corner and install it.
+
 
 ### Manual
 
@@ -89,9 +86,9 @@ If you set a start time later than the end time (e.g. 22:00 → 06:00), the card
 - Times are set in 5-minute increments while dragging.
 - The card calls `input_datetime.set_datetime` on both entities as you drag.
 
-## Support
+## 💓 Support
 
-If this extension is helping you in your daily life you can buy me a coffee.    
+If this extension is helping you in your daily life, you can buy me a coffee.    
 [![Buy Me A Coffee](https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=☕&slug=dodog&button_colour=FFDD00&font_colour=000000&font_family=Lato&outline_colour=000000&coffee_colour=ffffff)](https://www.buymeacoffee.com/dodog)
 
 ## License
