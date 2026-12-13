@@ -30,11 +30,11 @@ input_datetime:
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace (HACS) (recommended)
 
 1. [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dodog&repository=simple-time-range-card&category=dashboard)
 
-2. Add this repository
+2. Add this repository `https://github.com/dodog/simple-time-range-card/`
 3. Click **download** on bottom right corner and install it.
 
 
